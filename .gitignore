@@ -1,0 +1,15 @@
+# Environnement virtuel
+env/
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+
+# Base de données locale
+db.sqlite3
+
+# VS Code settings
+.vscode/
+
+# Secrets / Config
+.env
